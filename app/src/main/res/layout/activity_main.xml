@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F9FA">
+
+    <!-- Search Card + Menu Button في الأعلى -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/searchCard"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="10dp"
+        app:cardCornerRadius="32dp"
+        app:cardElevation="8dp"
+        app:cardBackgroundColor="@android:color/white"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/menuButton">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp">
+
+            <ImageView
+                android:id="@+id/logoImage"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/logoapp"
+                android:contentDescription="Logo"
+                android:scaleType="centerCrop"
+                android:layout_marginEnd="8dp" />
+
+            <SearchView
+                android:id="@+id/searchView"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:queryHint="Search tourist places..."
+                android:iconifiedByDefault="false"
+                android:background="@android:color/white"
+                android:paddingStart="0dp"
+                app:iconifiedByDefault="false" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- زر المنيو -->
+    <ImageView
+        android:id="@+id/menuButton"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="16dp"
+        app:layout_constraintTop_toTopOf="@id/searchCard"
+        app:layout_constraintBottom_toBottomOf="@id/searchCard"
+        app:layout_constraintStart_toEndOf="@id/searchCard"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:src="@drawable/menu"
+        android:background="@android:color/transparent"
+        android:scaleType="centerCrop" />
+
+    <!-- الخريطة في الوسط -->
+    <fragment
+        android:id="@+id/map"
+        android:name="com.google.android.gms.maps.SupportMapFragment"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toBottomOf="@id/searchCard"
+        app:layout_constraintBottom_toTopOf="@id/legendCard"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Legend Card في الأسفل -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/legendCard"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginBottom="12dp"
+        app:cardCornerRadius="24dp"
+        app:cardElevation="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:cardBackgroundColor="@color/legendBackground">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+        android:orientation="horizontal"
+        android:padding="8dp"
+        android:gravity="center_vertical">
+
+        <!-- Cultural -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <ImageView
+                android:id="@+id/iconCultural"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/castle" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cultural"
+                android:textSize="11sp"
+            android:textStyle="bold"
+            android:textColor="@color/legendText"
+            android:layout_marginStart="6dp"
+            android:singleLine="true" />
+        </LinearLayout>
+
+        <!-- Beach -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <ImageView
+                android:id="@+id/iconBeach"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/ship" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Beach"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:textColor="@color/legendText"
+                android:layout_marginStart="6dp"
+                android:singleLine="true" />
+        </LinearLayout>
+
+        <!-- Adventure -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <ImageView
+                android:id="@+id/iconAdventure"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/adventure1" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Adventure"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:textColor="@color/legendText"
+                android:layout_marginStart="6dp"
+                android:singleLine="true" />
+        </LinearLayout>
+
+        <!-- Natural -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <ImageView
+                android:id="@+id/iconNatural"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/natural1" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Natural"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:textColor="@color/legendText"
+                android:layout_marginStart="6dp"
+                android:singleLine="true" />
+        </LinearLayout>
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

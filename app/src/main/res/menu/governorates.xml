@@ -1,0 +1,25 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+
+    <item android:title="Muscat" />
+    <item android:title="Dhofar" />
+    <item android:title="North Batinah" />
+    <item android:title="South Batinah" />
+    <item android:title="Al Dakhiliyah" />
+    <item android:title="North Sharqiyah" />
+    <item android:title="South Sharqiyah" />
+    <item android:title="Musandam" />
+    <item android:title="Al Dhahirah" />
+    <item android:title="Al Buraymi" />
+    <item android:title="Al Wusta" />
+
+
+    <!-- 🟢 خيار Log out مع الأيقونة والنص -->
+    <item
+        android:id="@+id/action_logout"
+        android:title="Log out"
+        android:icon="@drawable/logout"
+        />
+
+</menu>

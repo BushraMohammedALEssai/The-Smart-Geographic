@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Smart Geographic</string>
+    <string-array name="governorates_array">
+        <item>Muscat</item>
+        <item>Dhofar</item>
+        <item>North Batinah</item>
+        <item>South Batinah</item>
+        <item>Al Dakhiliyah</item>
+        <item>North Sharqiyah</item>
+        <item>South Sharqiyah</item>
+        <item>Musandam</item>
+        <item>Al Dhahirah</item>
+        <item>Al Buraymi</item>
+        <item>Al Wusta</item>
+    </string-array>
+
+</resources>
